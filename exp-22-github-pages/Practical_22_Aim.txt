@@ -1,8 +1,8 @@
 INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106) - PRACTICAL FILE
 ====================================================================
 Practical No. : 22
-Student       : Rahul Kakwani
-Roll No.      : 2610990058
+Student       : Jasmanbir Singh
+Roll No.      : 2610990806
 Group         : G-10 (Sem: 1st, BE CSE)
 Faculty       : Dr. Abhishek Khanna
 University    : Chitkara University, Punjab
